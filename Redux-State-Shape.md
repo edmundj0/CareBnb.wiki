@@ -1,3 +1,4 @@
+```
 state = {
     "session": {
         "user": {
@@ -17,3 +18,4 @@ state = {
         "spotReviews": {...}
     }
 }
+```
