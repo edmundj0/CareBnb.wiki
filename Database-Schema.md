@@ -1,0 +1,1 @@
+![airbnb-database-schema](https://raw.githubusercontent.com/edmundj0/API-Project/main/backend/airbnb_dbdiagram.png)
